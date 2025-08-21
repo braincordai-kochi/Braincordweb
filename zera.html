@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zera AI - LLM Model</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #0d0d0d, #1a1a1a);
+      color: white;
+    }
+
+    header {
+      display: flex;
+      justify-content: flex-end;
+      padding: 20px;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      background: #4cafef;
+      padding: 8px 16px;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+
+    header a:hover {
+      background: #3b9bd6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #4cafef;
+    }
+
+    p.description {
+      max-width: 800px;
+      margin: 0 auto 40px auto;
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: #ddd;
+    }
+
+    .search-bar {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 20px;
+    }
+
+    .search-bar input {
+      padding: 12px;
+      border: none;
+      border-radius: 6px 0 0 6px;
+      outline: none;
+      width: 350px;
+      max-width: 100%;
+    }
+
+    .search-bar button {
+      border: none;
+      padding: 12px 16px;
+      cursor: pointer;
+      font-size: 1.2rem;
+      background: #4cafef;
+      color: white;
+      transition: background 0.3s;
+    }
+
+    .search-bar button:hover {
+      background: #3b9bd6;
+    }
+
+    .search-bar .add-btn {
+      border-radius: 0;
+    }
+
+    .search-bar .go-btn {
+      border-radius: 0 6px 6px 0;
+    }
+
+     /* ✅ Footer */
+    footer {
+      background: #111;
+      color: #bbb;
+      padding: 30px 20px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 5px 0;
+      font-size: 0.9rem;
+    }
+
+    footer strong {
+      color: #4cafef;
+    }
+
+    /* ✅ Responsive */
+    @media (max-width: 768px) {
+      .search-bar {
+        padding: 0 20px; /* ✅ Left & right padding on mobile */
+      }
+
+      .search-bar input {
+        width: 100%;
+        font-size: 0.95rem;
+      }
+
+      .search-bar button {
+        font-size: 1rem;
+        padding: 10px 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html">Home</a>
+  </header>
+
+  <div class="container">
+    <h1>Zera AI - LLM Model</h1>
+    <p class="description">
+      Zera AI is a cutting-edge Large Language Model designed to understand, process, and generate human-like language with high precision. 
+      It is built to enhance decision-making, improve automation, and support business applications across industries. 
+      
+    </p>
+
+    <div class="search-bar">
+      <input type="text" placeholder="Ask to Zera AI" onfocus="this.placeholder=''" onblur="this.placeholder='Ask to Zera AI'">
+      <button class="add-btn">+</button>
+      <button class="go-btn" onclick="showMessage()">➤</button>
+    </div>
+  </div>
+
+  <footer>
+    <p><strong>Braincode.ai</strong> © 2025. All Rights Reserved.</p>
+    <p>Powered by Zera AI</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("We are currently working on this LLM Model. It will be launched soon. Thank you for your patience.");
+    }
+  </script>
+
+</body>
+</html>
